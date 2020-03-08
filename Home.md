@@ -1,5 +1,5 @@
-PETICIONES DE DATOS A OTROS GRUPOS:
--->DHO:
+PETICIONES DE DATOS A OTROS GRUPOS:<br></br>
+-->DHO:<br></br>
 //Lo usamos para listar las reservas de un usuario<br></br>
 @GetMapping(/reservas/{id_usuario})<br></br>
 Enviamos el id del usuario.<br></br>
