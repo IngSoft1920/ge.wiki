@@ -4,7 +4,7 @@ PETICIONES DE DATOS A OTROS GRUPOS:<br></br>
 @GetMapping(/reservas/{id_usuario})<br></br>
 Enviamos el id del usuario.<br></br>
 Recibimos:<br></br>
-{
+{<br></br>
 "id_reserva": String,<br></br>
 "num_hab": Integer,<br></br>
 "fecha": String,<br></br>
@@ -15,30 +15,30 @@ Recibimos:<br></br>
 @GetMapping(/serviciosDisponibles/{nombre_hotel})<br></br>
 Enviamos el nombre del hotel.<br></br>
 Recibimos:<br></br>
-{
+{<br></br>
 "servicios_disponibles": String[]<br></br>
 }<br></br>
 
 //Lo usamos para saber que disponibilidad mostrar a la hora de seleccionar la hora en cada reserva de servicio<br></br>
 @GetMapping(/serviciosHoras)<br></br>
 Enviamos el servicio del que queremos saber su disponibilidad(horas):<br></br>
-{
+{<br></br>
 "servicio":String<br></br>
 }<br></br>
 Recibimos:<br></br>
-{
+{<br></br>
 "horas_disponibles": String[]<br></br>
 }<br></br>
 
 //Lo usamos para listar todos los servicios que tiene reservados un usuario<br></br>
 @GetMapping(/serviciosReservados)<br></br>
 Enviamos el id del usuario y el id de reserva:<br></br>
-{
+{<br></br>
 "id_usuario": String,<br></br>
 "id_reserva": String<br></br>
 }<br></br>
 Recibimos:<br></br>
-{
+{<br></br>
 "servicios_reservados": String[]<br></br>
 }<br></br>
 
@@ -47,7 +47,7 @@ ENVIO DE DATOS A OTROS GRUPOS:<br></br>
 
 @PostMapping(/reservar_servicio)<br></br>
 Enviamos:<br></br>
-{
+{<br></br>
 "nombre_servicio":String,<br></br>
 "hora_servicio": String,<br></br>
 "num_personas": Integer,<br></br>
