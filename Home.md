@@ -11,36 +11,36 @@ Recibimos:<br></br>
 "nombre_hotel":String 
 }
 
-//Lo usamos para mostar los servicios disponibles a reservar por el usuario
-@GetMapping(/serviciosDisponibles/{nombre_hotel})
-Enviamos el nombre del hotel.
-Recibimos:
+//Lo usamos para mostar los servicios disponibles a reservar por el usuario<br></br>
+@GetMapping(/serviciosDisponibles/{nombre_hotel})<br></br>
+Enviamos el nombre del hotel.<br></br>
+Recibimos:<br></br>
 {
 "servicios_disponibles": String[]
-}
+}<br></br>
 
-//Lo usamos para saber que disponibilidad mostrar a la hora de seleccionar la hora en cada reserva de servicio
-@GetMapping(/serviciosHoras)
-Enviamos el servicio del que queremos saber su disponibilidad(horas):
+//Lo usamos para saber que disponibilidad mostrar a la hora de seleccionar la hora en cada reserva de servicio<br></br>
+@GetMapping(/serviciosHoras)<br></br>
+Enviamos el servicio del que queremos saber su disponibilidad(horas):<br></br>
 {
 "servicio":String
-}
-Recibimos:
+}<br></br>
+Recibimos:<br></br>
 {
 "horas_disponibles": String[]
-}
+}<br></br>
 
-//Lo usamos para listar todos los servicios que tiene reservados un usuario
-@GetMapping(/serviciosReservados)
-Enviamos el id del usuario y el id de reserva:
+//Lo usamos para listar todos los servicios que tiene reservados un usuario<br></br>
+@GetMapping(/serviciosReservados)<br></br>
+Enviamos el id del usuario y el id de reserva:<br></br>
 {
 "id_usuario": String,
 "id_reserva": String
-}
-Recibimos:
+}<br></br>
+Recibimos:<br></br>
 {
 "servicios_reservados": String[]
-}
+}<br></br>
 
 
 ENVIO DE DATOS A OTROS GRUPOS:
