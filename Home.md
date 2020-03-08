@@ -1,19 +1,25 @@
 PETICIONES DE DATOS A OTROS GRUPOS:<br></br>
 -->DHO:<br></br>
 //Lo usamos para listar las reservas de un usuario<br></br>
-@GetMapping(/reservas/{id_usuario})<br></br>
-Enviamos el id del usuario.<br></br>
+@GetMapping(/reservas)<br></br>
+Enviamos:<br></br>
+{<br></br>
+"id_usuario": Integer,<br></br>
+}<br></br>
 Recibimos:<br></br>
 {<br></br>
-"id_reserva": String,<br></br>
+"id_reserva": Integer,<br></br>
 "num_hab": Integer,<br></br>
 "fecha": String,<br></br>
 "nombre_hotel":String <br></br>
 }
 
 //Lo usamos para mostar los servicios disponibles a reservar por el usuario<br></br>
-@GetMapping(/serviciosDisponibles/{nombre_hotel})<br></br>
-Enviamos el nombre del hotel.<br></br>
+@GetMapping(/serviciosDisponibles)<br></br>
+Enviamos:<br></br>
+{<br></br>
+"nombre_hotel": String<br></br>
+}
 Recibimos:<br></br>
 {<br></br>
 "servicios_disponibles": String[]<br></br>
@@ -34,8 +40,8 @@ Recibimos:<br></br>
 @GetMapping(/serviciosReservados)<br></br>
 Enviamos el id del usuario y el id de reserva:<br></br>
 {<br></br>
-"id_usuario": String,<br></br>
-"id_reserva": String<br></br>
+"id_usuario": Integer,<br></br>
+"id_reserva": Integer<br></br>
 }<br></br>
 Recibimos:<br></br>
 {<br></br>
@@ -52,8 +58,8 @@ Enviamos:<br></br>
 "nombre_servicio":String,<br></br>
 "hora_servicio": String,<br></br>
 "num_personas": Integer,<br></br>
-"id_usuario": String,<br></br>
-"id_reserva": String<br></br>
+"id_usuario": Integer,<br></br>
+"id_reserva": Integer<br></br>
 }<br></br>
 Recibimos:<br></br>
 {}<br></br>
@@ -62,8 +68,8 @@ Recibimos:<br></br>
 @PostMapping(/informarIncidencia)<br></br>
 Enviamos:<br></br>
 {<br></br>
-"id_usuario": String,<br></br>
-"id_reserva": String,<br></br>
+"id_usuario": Integer,<br></br>
+"id_reserva": Integer,<br></br>
 "asunto": String,<br></br>
 "mensaje": String<br></br>
 }<br></br>
@@ -75,8 +81,8 @@ Recibimos:<br></br>
 @PostMapping(/reservarMesa)
 Enviamos:
 {
-"id_usuario": String,<br></br>
-"id_reserva": String,<br></br>
+"id_usuario": Integer,<br></br>
+"id_reserva": Integer,<br></br>
 "nombre_hotel": String,<br></br>
 "nombre_restaurant": String,<br></br>
 "hora": String,<br></br>
@@ -89,8 +95,8 @@ Recibimos:<br></br>
 @PostMapping(/enviarEncargoComida)<br></br>
 Enviamos:<br></br>
 {<br></br>
-"id_usuario": String,<br></br>
-"id_reserva": String,<br></br>
+"id_usuario": Integer,<br></br>
+"id_reserva": Integer,<br></br>
 ---TODAVIA POR DEFINIR---
 }
 
