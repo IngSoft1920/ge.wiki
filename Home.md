@@ -71,6 +71,7 @@ Enviamos:<br></br>
 Recibimos:<br></br>
 {}<br></br>
 
+//Mandamos la reserva de una mesa
 @PostMapping(/reservarMesa)
 Enviamos:
 {
@@ -80,7 +81,17 @@ Enviamos:
 "nombre_restaurant": String,<br></br>
 "hora": String,<br></br>
 "num_personas": Integer<br></br>
+}
+Recibimos:<br></br>
+{}<br></br>
 
+//Enviamos el encargo de comida que se quiere hacer a una habitacion
+@PostMapping(/enviarEncargoComida)<br></br>
+Enviamos:<br></br>
+{<br></br>
+"id_usuario": String,<br></br>
+"id_reserva": String,<br></br>
+---TODAVIA POR DEFINIR---
 }
 
 
