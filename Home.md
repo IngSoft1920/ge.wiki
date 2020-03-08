@@ -44,7 +44,8 @@ Recibimos:<br></br>
 
 
 ENVIO DE DATOS A OTROS GRUPOS:<br></br>
-
+-->DHO:<br></br>
+//Mandamos el servicio que se quiere reservar
 @PostMapping(/reservar_servicio)<br></br>
 Enviamos:<br></br>
 {<br></br>
@@ -53,9 +54,35 @@ Enviamos:<br></br>
 "num_personas": Integer,<br></br>
 "id_usuario": String,<br></br>
 "id_reserva": String<br></br>
-}
+}<br></br>
 Recibimos:<br></br>
 {}<br></br>
+
+//Mandamos la incidencia de la que se quiere informar
+@PostMapping(/informarIncidencia)<br></br>
+Enviamos:<br></br>
+{<br></br>
+"id_usuario": String,<br></br>
+"id_reserva": String,<br></br>
+"asunto": String,<br></br>
+"mensaje": String<br></br>
+}<br></br>
+
+Recibimos:<br></br>
+{}<br></br>
+
+@PostMapping(/reservarMesa)
+Enviamos:
+{
+"id_usuario": String,<br></br>
+"id_reserva": String,<br></br>
+"nombre_hotel": String,<br></br>
+"nombre_restaurant": String,<br></br>
+"hora": String,<br></br>
+"num_personas": Integer<br></br>
+
+}
+
 
 
 
