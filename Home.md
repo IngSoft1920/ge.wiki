@@ -1,9 +1,9 @@
 PETICIONES DE DATOS A OTROS GRUPOS:
 -->DHO:
 //Lo usamos para listar las reservas de un usuario<br></br>
-@GetMapping(/reservas/{id_usuario})
-Enviamos el id del usuario.
-Recibimos:
+@GetMapping(/reservas/{id_usuario})<br></br>
+Enviamos el id del usuario.<br></br>
+Recibimos:<br></br>
 {
 "id_reserva": String,
 "num_hab": Integer,
