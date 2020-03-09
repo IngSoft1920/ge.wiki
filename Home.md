@@ -101,6 +101,42 @@ Enviamos:<br></br>
 ---TODAVIA POR DEFINIR---
 }
 
+//Enviamos la hora a la que va a hacer check in el cliente
+@PostMapping(/envioCkeckIn)<br></br>
+Enviamos:<br></br>
+{<br></br>
+"id_usuario": Integer,<br></br>
+"id_reserva": Integer,<br></br>
+"hora_llegada": String,<br></br>
+"mensaje": String <br></br>
+}<br></br>
+Recibimos:<br></br>
+{}
+
+//La hora a la que va a hacer check out el cliente
+@PostMapping(/envioCkeckOut)<br></br>
+Enviamos:<br></br>
+{<br></br>
+"id_usuario": Integer,<br></br>
+"id_reserva": Integer,<br></br>
+"hora_salida": String,<br></br>
+}<br></br>
+Recibimos:<br></br>
+{}
+
+//Pedimos la factura NO definitiva de una reserva de un cliente
+@PostMapping(/envioFactura)<br></br>
+Enviamos:<br></br>
+{<br></br>
+"id_usuario": Integer,<br></br>
+"id_reserva": Integer,<br></br>
+}<br></br>
+Recibimos:<br></br>
+{<br></br>
+"factura": PDF??<br></br>
+}<br></br>
+
+
 
 
 
