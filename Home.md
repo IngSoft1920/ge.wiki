@@ -11,7 +11,8 @@ Recibimos:<br></br>
 "id_reserva": Integer,<br></br>
 "num_hab": Integer,<br></br>
 "fecha": String,<br></br>
-"nombre_hotel":String <br></br>
+"nombre_hotel":String <br></br>,
+"is_check_in": Boolean<br></br>
 }
 
 //Lo usamos para mostar los servicios disponibles a reservar por el usuario<br></br>
