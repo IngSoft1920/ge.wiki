@@ -53,6 +53,7 @@ Recibimos:<br></br>
 @GetMapping(/incidencias)<br></br>
 Enviamos:<br></br>
 {}
+<br></br>
 Recibimos:<br></br>
 {<br></br>
 "asuntos": String[]<br></br>
