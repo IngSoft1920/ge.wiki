@@ -49,6 +49,14 @@ Recibimos:<br></br>
 "servicios_reservados": String[]<br></br>
 }<br></br>
 
+//Recibir asuntos disponibles para las incidencias
+@GetMapping(/incidencias)<br></br>
+Enviamos:<br></br>
+{}
+Recibimos:<br></br>
+{<br></br>
+"asuntos": String[]<br></br>
+}<br></br>
 
 ENVIO DE DATOS A OTROS GRUPOS:<br></br>
 -->DHO:<br></br>
