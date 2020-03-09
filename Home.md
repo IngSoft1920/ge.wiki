@@ -79,9 +79,9 @@ Recibimos:<br></br>
 {}<br></br>
 
 //Mandamos la reserva de una mesa
-@PostMapping(/reservarMesa)
-Enviamos:
-{
+@PostMapping(/reservarMesa)<br></br>
+Enviamos:<br></br>
+{<br></br>
 "id_usuario": Integer,<br></br>
 "id_reserva": Integer,<br></br>
 "nombre_hotel": String,<br></br>
