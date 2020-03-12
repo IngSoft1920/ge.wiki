@@ -49,7 +49,7 @@ Recibimos:<br></br>
 "servicios_reservados": String[]<br></br>
 }<br></br>
 
-//Recibir asuntos disponibles para las incidencias
+//Recibir asuntos disponibles para las incidencias<br></br>
 @GetMapping(/incidencias)<br></br>
 Enviamos:<br></br>
 {}
@@ -74,7 +74,7 @@ Enviamos:<br></br>
 Recibimos:<br></br>
 {}<br></br>
 
-//Mandamos la incidencia de la que se quiere informar
+//Mandamos la incidencia de la que se quiere informar<br></br>
 @PostMapping(/informarIncidencia)<br></br>
 Enviamos:<br></br>
 {<br></br>
@@ -87,7 +87,7 @@ Enviamos:<br></br>
 Recibimos:<br></br>
 {}<br></br>
 
-//Mandamos la reserva de una mesa
+//Mandamos la reserva de una mesa<br></br>
 @PostMapping(/reservarMesa)<br></br>
 Enviamos:<br></br>
 {<br></br>
@@ -101,7 +101,7 @@ Enviamos:<br></br>
 Recibimos:<br></br>
 {}<br></br>
 
-//Enviamos el encargo de comida que se quiere hacer a una habitacion
+//Enviamos el encargo de comida que se quiere hacer a una habitacion<br></br>
 @PostMapping(/enviarEncargoComida)<br></br>
 Enviamos:<br></br>
 {<br></br>
@@ -110,7 +110,7 @@ Enviamos:<br></br>
 ---TODAVIA POR DEFINIR---
 }
 
-//Enviamos la hora a la que va a hacer check in el cliente
+//Enviamos la hora a la que va a hacer check in el cliente<br></br>
 @PostMapping(/envioCkeckIn)<br></br>
 Enviamos:<br></br>
 {<br></br>
@@ -122,7 +122,7 @@ Enviamos:<br></br>
 Recibimos:<br></br>
 {}
 
-//La hora a la que va a hacer check out el cliente
+//La hora a la que va a hacer check out el cliente<br></br>
 @PostMapping(/envioCkeckOut)<br></br>
 Enviamos:<br></br>
 {<br></br>
@@ -133,7 +133,7 @@ Enviamos:<br></br>
 Recibimos:<br></br>
 {}
 
-//Pedimos la factura NO definitiva de una reserva de un cliente
+//Pedimos la factura NO definitiva de una reserva de un cliente<br></br>
 @PostMapping(/envioFactura)<br></br>
 Enviamos:<br></br>
 {<br></br>
