@@ -15,8 +15,8 @@ Recibimos:<br></br>
 "is_check_in": Boolean<br></br>
 }
 
-//Lo usamos para mostar los servicios disponibles a reservar por el usuario<br></br>
-@GetMapping(/serviciosDisponibles)<br></br>-------HECHO-------
+//Lo usamos para mostar los servicios disponibles a reservar por el usuario<br></br>-------HECHO-------<br></br>
+@GetMapping(/serviciosDisponibles)<br></br>
 Enviamos:<br></br>
 {<br></br>
 "nombre_hotel": String<br></br>
