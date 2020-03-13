@@ -16,7 +16,7 @@ Recibimos:<br></br>
 }
 
 //Lo usamos para mostar los servicios disponibles a reservar por el usuario<br></br>
-@GetMapping(/serviciosDisponibles)<br></br>
+@GetMapping(/serviciosDisponibles)<br></br>-------HECHO-------
 Enviamos:<br></br>
 {<br></br>
 "nombre_hotel": String<br></br>
